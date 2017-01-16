@@ -15,5 +15,5 @@ Welcome to the zhiyuango wiki! I would like to try build a live-chat application
       $ go get github.com/rogpeppe/godef
       $ go build github.com/rogpeppe/godef
 ```
-1. Install godef
+
 
