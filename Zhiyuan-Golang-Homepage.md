@@ -8,10 +8,12 @@ Welcome to the zhiyuango wiki! I would like to try build a live-chat application
 1. install gocode  
    go get -u -ldflags -H=windowsgui github.com/nsf/gocode
 1. install gdb: download littleide https://sourceforge.net/projects/liteide 
-1. install guru: 
+1. install guru and godef: 
 ```
       $ go get golang.org/x/tools/cmd/guru
       $ go build golang.org/x/tools/cmd/guru
+      $ go get github.com/rogpeppe/godef
+      $ go build github.com/rogpeppe/godef
 ```
 1. Install godef
 
