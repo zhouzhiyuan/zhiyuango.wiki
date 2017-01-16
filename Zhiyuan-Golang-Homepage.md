@@ -2,9 +2,9 @@ Welcome to the zhiyuango wiki! I would like to try build a live-chat application
 
 ##   Dev Environment  Setup：
 1. Eclipse Neon
-1. Go go version go1.7.3 windows/amd64
+1. Install Go version go1.7.3 windows/amd64
 1. git version 2.11.0.windows.1
-1. GoClipse	0.16.1
+1. Install GoClipse	0.16.1
 1. install gocode  
    go get -u -ldflags -H=windowsgui github.com/nsf/gocode
 1. install gdb: download littleide https://sourceforge.net/projects/liteide 
